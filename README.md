@@ -31,4 +31,4 @@ B.S. Computer Science & Information Security · CUNY John Jay · Sept 2025
 
 ---
 
-📬 Open to backend / ML engineering roles · DarellT@proton.me
+📬 Open to backend / Fullstack engineering roles · DarellT@proton.me
